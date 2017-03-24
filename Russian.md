@@ -31,3 +31,60 @@
 
 ---
 
+**Q: Как подключить PostgreSQL в качестве внешнего словаря по ODBC?**  
+**A:** На примере с Ubuntu:
+
+Устанавливаем unixodbc и ODBC-драйвер для PostgreSQL:
+
+    sudo apt-get install -y unixodbc
+    sudo apt-get install -y odbcinst
+    sudo apt-get install -y odbc-postgresql
+
+В /etc/odbc.ini пишем:
+
+    [DEFAULT]
+    Driver = myconnection
+
+    [myconnection]
+    Description         = PostgreSQL connection to norma
+    Driver              = PostgreSQL Unicode
+    Database            = norma
+    Servername          = 10.33.55.77
+    UserName            = username
+    Password            = password
+    Port                = 5432
+    Protocol            = 9.3
+    ReadOnly            = No
+    RowVersioning       = No
+    ShowSystemTables    = No
+    ConnSettings        =
+
+В xml-конфиге словаря ClickHouse:
+
+    <dictionary>
+        <name>table_name</name>
+        <source>
+            <odbc>
+                <table>postgresql_table</table>
+                <connection_string>DSN=myconnection</connection_string> <!— может потребоваться UID=norma;PWD=norma;, но по идее не должно —->
+            </odbc>
+        </source>
+        <lifetime>
+            <min>300</min>
+            <max>360</max>
+        </lifetime>
+        <layout>
+            <flat/>
+        </layout>
+        <structure>
+            <id>
+                <name>id</name>
+            </id>
+            <attribute>
+                <name>some_column</name>
+                <type>Int32</type>
+                <null_value>-1</null_value>
+            </attribute>
+            <!-- и так далее -->
+        </structure>
+    </dictionary>
