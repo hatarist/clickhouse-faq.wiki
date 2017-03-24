@@ -1,12 +1,12 @@
-# FAQ по ClickHouse (на русском)
+## FAQ по ClickHouse (на русском)
 
-## Где можно узнать вкратце про изменения в новых версиях?
+### Где можно узнать вкратце про изменения в новых версиях?
 
 В чейнджлоге: [CHANGELOG.md](https://github.com/yandex/ClickHouse/blob/master/CHANGELOG.md).
 
 ---
 
-## Как открыть доступ к серверу по сети?
+### Как открыть доступ к серверу по сети?
 
 Добавить/изменить в `clickhouse-server/config.xml` тег `<listen_host>`, например:
 
@@ -18,7 +18,7 @@
 
 ---
 
-## У нас в таблице есть столбец timestamp (DateTime). Для движка MergeTree нужен столбец с Date. Как заполнить столбец с датой наименьшими усилиями?
+### У нас в таблице есть столбец timestamp (DateTime). Для движка MergeTree нужен столбец с Date. Как заполнить столбец с датой наименьшими усилиями?
 
 Можно создать столбец `date Date DEFAULT toDate(timestamp)`, а при INSERT'е данных в таблицу не указывать его во входящих данных:
 
@@ -34,7 +34,7 @@
 
 ---
 
-## Q: Как подключить PostgreSQL в качестве внешнего словаря по ODBC?
+### Как подключить PostgreSQL в качестве внешнего словаря по ODBC?
 
 На примере с Ubuntu. Устанавливаем unixODBC и ODBC-драйвер для PostgreSQL:
 
@@ -100,16 +100,16 @@
 
 ---
 
-## Какие есть библиотеки/клиенты для разных языков программирования?**  
+#### Какие есть библиотеки/клиенты для разных языков программирования?**  
 
-### C++
+##### C++
 
  - [artpaul/clickhouse-cpp](https://github.com/artpaul/clickhouse-cpp)
 
-### C#
+##### C#
 
 
-### Golang
+##### Golang
 
  - [roistat/go-clickhouse](https://github.com/roistat/go-clickhouse)
  - [kshvakov/clickhouse](https://github.com/kshvakov/clickhouse)
