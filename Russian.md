@@ -64,7 +64,7 @@
         <source>
             <odbc>
                 <table>postgresql_table</table>
-                <connection_string>DSN=myconnection</connection_string> <!— может потребоваться UID=norma;PWD=norma;, но по идее не должно —->
+                <connection_string>DSN=myconnection</connection_string> <!-- может потребоваться `UID=username;PWD=password;` но по идее не должно -->
             </odbc>
         </source>
         <lifetime>
@@ -87,7 +87,7 @@
         </structure>
     </dictionary>
 
-Может понадобиться в odbc.ini указать полный путь до библиотеки с драйвером:
+Может понадобиться в `odbc.ini` указать полный путь до библиотеки с драйвером:
 
     DRIVER=/usr/local/lib/psqlodbcw.so
 
