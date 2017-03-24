@@ -1,12 +1,14 @@
-## FAQ по ClickHouse (на русском)
+# FAQ по ClickHouse (на русском)
 
-**Q: Где можно узнать вкратце про изменения в новых версиях?**  
-**A:** В чейнджлоге: [CHANGELOG.md](https://github.com/yandex/ClickHouse/blob/master/CHANGELOG.md).
+## Где можно узнать вкратце про изменения в новых версиях?
+
+В чейнджлоге: [CHANGELOG.md](https://github.com/yandex/ClickHouse/blob/master/CHANGELOG.md).
 
 ---
 
-**Q: Как открыть доступ к серверу по сети?**  
-**A:** Добавить/изменить в `clickhouse-server/config.xml` тег `<listen_host>`, например:
+## Как открыть доступ к серверу по сети?
+
+Добавить/изменить в `clickhouse-server/config.xml` тег `<listen_host>`, например:
 
     <listen_host>10.55.33.77</listen_host>
 
@@ -16,8 +18,9 @@
 
 ---
 
-**Q: У нас в таблице есть столбец timestamp (DateTime). Для движка MergeTree нужен столбец с Date. Как заполнить столбец с датой наименьшими усилиями?**  
-**A:** Можно создать столбец `date Date DEFAULT toDate(timestamp)`, а при INSERT'е данных в таблицу не указывать его во входящих данных:
+## У нас в таблице есть столбец timestamp (DateTime). Для движка MergeTree нужен столбец с Date. Как заполнить столбец с датой наименьшими усилиями?
+
+Можно создать столбец `date Date DEFAULT toDate(timestamp)`, а при INSERT'е данных в таблицу не указывать его во входящих данных:
 
     :) INSERT INTO table (timestamp, s1, s2, x, y) VALUES ('2017-03-23 13:37:00', 'hello', 'world', 123, 456);
 
@@ -31,10 +34,9 @@
 
 ---
 
-**Q: Как подключить PostgreSQL в качестве внешнего словаря по ODBC?**  
-**A:** На примере с Ubuntu:
+## Q: Как подключить PostgreSQL в качестве внешнего словаря по ODBC?
 
-Устанавливаем unixODBC и ODBC-драйвер для PostgreSQL:
+На примере с Ubuntu. Устанавливаем unixODBC и ODBC-драйвер для PostgreSQL:
 
     sudo apt-get install -y unixodbc odbcinst odbc-postgresql
 
@@ -95,4 +97,21 @@
 Может понадобиться в `odbc.ini` указать полный путь до библиотеки с драйвером:
 
     DRIVER=/usr/local/lib/psqlodbcw.so
+
+---
+
+## Какие есть библиотеки/клиенты для разных языков программирования?**  
+
+### C++
+
+ - [artpaul/clickhouse-cpp](https://github.com/artpaul/clickhouse-cpp)
+
+### C#
+
+
+### Golang
+
+ - [roistat/go-clickhouse](https://github.com/roistat/go-clickhouse)
+ - [kshvakov/clickhouse](https://github.com/kshvakov/clickhouse)
+
 
