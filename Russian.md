@@ -1,10 +1,10 @@
 ## FAQ по ClickHouse (на русском)
 
-**Q:** Где можно узнать вкратце про изменения в новых версиях?  
+**Q: Где можно узнать вкратце про изменения в новых версиях?**  
 **A:** В чейнджлоге: [CHANGELOG.md](https://github.com/yandex/ClickHouse/blob/master/CHANGELOG.md).
 
 
-**Q:** Как включить доступ к серверу внутри сети?  
+**Q: Как включить доступ к серверу внутри сети?**  
 **A:** Добавить/изменить в `clickhouse-server/config.xml` тег `<listen_host>`, например:
 
     <listen_host>10.55.33.77</listen_host>
@@ -14,7 +14,7 @@
     <!-- <listen_host>::</listen_host> -->
 
 
-**Q:** У нас в таблице есть столбец timestamp (DateTime). Для движка MergeTree нужен столбец с Date. Как заполнить столбец с датой наименьшими усилиями?  
+**Q: У нас в таблице есть столбец timestamp (DateTime). Для движка MergeTree нужен столбец с Date. Как заполнить столбец с датой наименьшими усилиями?**  
 **A:** Можно создать столбец `date Date DEFAULT toDate(timestamp)`, а при INSERT'е данных в таблицу не указывать его во входящих данных:
 
     :) INSERT INTO table (timestamp, s1, s2, x, y) VALUES ('2017-03-23 13:37:00', 'hello', 'world', 123, 456);
