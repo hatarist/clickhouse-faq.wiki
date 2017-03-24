@@ -1,0 +1,1 @@
+## ClickHouse FAQ (in English)
