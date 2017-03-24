@@ -47,7 +47,7 @@
     Description         = PostgreSQL connection to my_db
     Driver              = PostgreSQL Unicode
     Database            = my_db
-    Servername          = 10.33.55.77
+    Servername          = 127.0.0.1
     UserName            = username
     Password            = password
     Port                = 5432
@@ -57,14 +57,19 @@
     ShowSystemTables    = No
     ConnSettings        =
 
-В xml-конфиге словаря ClickHouse:
+В XML-конфиге словаря ClickHouse:
 
     <dictionary>
         <name>table_name</name>
         <source>
             <odbc>
+                <!-- в connection_string можно указывать следующие параметры: -->
+                <!-- DSN=myconnection;UID=username;PWD=password;HOST=127.0.0.1;PORT=5432;DATABASE=my_db -->
+                <connection_string>DSN=myconnection</connection_string> <!-- может потребоваться `UID=username;PWD=password;` -->
+
+                <!-- <db>my_db</db> -->
                 <table>postgresql_table</table>
-                <connection_string>DSN=myconnection</connection_string> <!-- может потребоваться `UID=username;PWD=password;` но по идее не должно -->
+                <!-- <where></where> -->
             </odbc>
         </source>
         <lifetime>
@@ -72,7 +77,7 @@
             <max>360</max>
         </lifetime>
         <layout>
-            <flat/>
+            <hashed/>
         </layout>
         <structure>
             <id>
@@ -80,8 +85,8 @@
             </id>
             <attribute>
                 <name>some_column</name>
-                <type>Int32</type>
-                <null_value>-1</null_value>
+                <type>UInt64</type>
+                <null_value>0</null_value>
             </attribute>
             <!-- и так далее -->
         </structure>
