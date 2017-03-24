@@ -100,7 +100,7 @@
 
 ---
 
-#### Какие есть библиотеки/клиенты для разных языков программирования?**  
+#### Какие есть библиотеки/клиенты/хелперы для разных языков программирования?
 
 ##### C++
 
@@ -108,10 +108,16 @@
 
 ##### C#
 
+ - [killwort/ClickHouse-Net](https://github.com/killwort/ClickHouse-Net)
 
 ##### Golang
 
  - [roistat/go-clickhouse](https://github.com/roistat/go-clickhouse)
  - [kshvakov/clickhouse](https://github.com/kshvakov/clickhouse)
 
+##### Python
+
+ - [Infinidat/infi.clickhouse_orm](https://github.com/Infinidat/infi.clickhouse_orm) - ORM
+ - [hatarist/clickhouse-cli](https://github.com/hatarist/clickhouse-cli) - CLI-клиент
+ - [cloudflare/sqlalchemy-clickhouse](https://github.com/cloudflare/sqlalchemy-clickhouse) - драйвер для SQLAlchemy
 
