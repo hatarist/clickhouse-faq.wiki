@@ -1,1 +1,1 @@
-## FAQ по ClickHouse
+## FAQ по ClickHouse (на русском)
