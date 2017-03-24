@@ -34,21 +34,19 @@
 **Q: Как подключить PostgreSQL в качестве внешнего словаря по ODBC?**  
 **A:** На примере с Ubuntu:
 
-Устанавливаем unixodbc и ODBC-драйвер для PostgreSQL:
+Устанавливаем unixODBC и ODBC-драйвер для PostgreSQL:
 
-    sudo apt-get install -y unixodbc
-    sudo apt-get install -y odbcinst
-    sudo apt-get install -y odbc-postgresql
+    sudo apt-get install -y unixodbc odbcinst odbc-postgresql
 
-В /etc/odbc.ini пишем:
+В `/etc/odbc.ini` (`~/.odbc.ini`) пишем:
 
     [DEFAULT]
     Driver = myconnection
 
     [myconnection]
-    Description         = PostgreSQL connection to norma
+    Description         = PostgreSQL connection to my_db
     Driver              = PostgreSQL Unicode
-    Database            = norma
+    Database            = my_db
     Servername          = 10.33.55.77
     UserName            = username
     Password            = password
@@ -88,3 +86,8 @@
             <!-- и так далее -->
         </structure>
     </dictionary>
+
+Может понадобиться в odbc.ini указать полный путь до библиотеки с драйвером:
+
+    DRIVER=/usr/local/lib/psqlodbcw.so
+
