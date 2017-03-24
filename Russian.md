@@ -115,9 +115,13 @@
  - [roistat/go-clickhouse](https://github.com/roistat/go-clickhouse)
  - [kshvakov/clickhouse](https://github.com/kshvakov/clickhouse)
 
+##### PHP
+
+ - [smi2/tabix.ui](https://github.com/smi2/tabix.ui) - веб-интерфейс с возможностью визуализации данных (ранее [smi2/clickhouse-frontend](https://github.com/smi2/clickhouse-frontend))
+ - [smi2/phpClickHouse](https://github.com/smi2/phpClickHouse)
+
 ##### Python
 
  - [Infinidat/infi.clickhouse_orm](https://github.com/Infinidat/infi.clickhouse_orm) - ORM
  - [hatarist/clickhouse-cli](https://github.com/hatarist/clickhouse-cli) - CLI-клиент
  - [cloudflare/sqlalchemy-clickhouse](https://github.com/cloudflare/sqlalchemy-clickhouse) - драйвер для SQLAlchemy
-
