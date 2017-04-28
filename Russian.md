@@ -132,3 +132,9 @@
  - [Infinidat/infi.clickhouse_orm](https://github.com/Infinidat/infi.clickhouse_orm) - ORM
  - [hatarist/clickhouse-cli](https://github.com/hatarist/clickhouse-cli) - CLI-клиент
  - [cloudflare/sqlalchemy-clickhouse](https://github.com/cloudflare/sqlalchemy-clickhouse) - драйвер для SQLAlchemy
+
+
+### А репозитории?
+
+- [CentOS](https://github.com/redsoftbiz/clickhouse-rpm/)
+- [Mac OS X](https://github.com/hatarist/homebrew-clickhouse/)
