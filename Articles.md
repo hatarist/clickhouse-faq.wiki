@@ -1,0 +1,2 @@
+ - [ClickHouse Primary Keys](https://medium.com/@f1yegor/clickhouse-primary-keys-2cf2a45d7324) by @[f1yegor](https://github.com/f1yegor)
+ - [1 Billion Taxi Rides on ClickHouse & an Intel Core i5](http://tech.marksblogg.com/billion-nyc-taxi-clickhouse.html) by @[marklit](https://github.com/marklit)
