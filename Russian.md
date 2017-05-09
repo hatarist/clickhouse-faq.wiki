@@ -119,8 +119,8 @@
 
 ##### Golang
 
- - [roistat/go-clickhouse](https://github.com/roistat/go-clickhouse)
- - [kshvakov/clickhouse](https://github.com/kshvakov/clickhouse)
+ - [roistat/go-clickhouse](https://github.com/roistat/go-clickhouse) - использует HTTP-протокол
+ - [kshvakov/clickhouse](https://github.com/kshvakov/clickhouse) - использует нативный протокол (по порту 9000)
 
 ##### PHP
 
