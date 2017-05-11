@@ -1,4 +1,6 @@
 ## Unofficial ClickHouse FAQ
 
- - [на русском](https://github.com/hatarist/clickhouse-faq/wiki/Russian)
- - [in English](https://github.com/hatarist/clickhouse-faq/wiki/English)
+ - [FAQ на русском](https://github.com/hatarist/clickhouse-faq/wiki/Russian)
+ - [FAQ in English](https://github.com/hatarist/clickhouse-faq/wiki/English)
+
+ - [Third-party tools](https://github.com/hatarist/clickhouse-faq/wiki/ThirdParty)
