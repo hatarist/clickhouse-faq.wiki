@@ -1,4 +1,12 @@
-# Third-party libraries/clients/tools for the ClickHouse
+This page contains all kinds of stuff - libraries, clients, tools, repositories.
+
+# Clients
+
+ - [smi2/tabix.ui](https://github.com/smi2/tabix.ui) - Web UI with data visualization features (formerly [clickhouse-frontend](https://github.com/smi2/clickhouse-frontend))
+ - [hatarist/clickhouse-cli](https://github.com/hatarist/clickhouse-cli) - CLI client
+
+
+# Libraries
 
 ## C++
 
@@ -15,14 +23,12 @@
 
 ## PHP
 
- - [smi2/tabix.ui](https://github.com/smi2/tabix.ui) - Web UI with some data visualization features (formerly [clickhouse-frontend](https://github.com/smi2/clickhouse-frontend))
  - [smi2/phpClickHouse](https://github.com/smi2/phpClickHouse)
  - [smi2/phpMigrationsClickhouse](https://github.com/smi2/phpMigrationsClickhouse) - migration tool
 
 ## Python
 
  - [Infinidat/infi.clickhouse_orm](https://github.com/Infinidat/infi.clickhouse_orm) - ORM
- - [hatarist/clickhouse-cli](https://github.com/hatarist/clickhouse-cli) - CLI-client
  - [cloudflare/sqlalchemy-clickhouse](https://github.com/cloudflare/sqlalchemy-clickhouse) - SQLAlchemy driver
  - [xzkostyan/clickhouse-sqlalchemy](https://github.com/xzkostyan/clickhouse-sqlalchemy) - another SQLAlchemy driver
 
