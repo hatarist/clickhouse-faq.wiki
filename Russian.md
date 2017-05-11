@@ -5,7 +5,6 @@
  - [[Как открыть доступ к серверу по сети?|Russian#Как открыть доступ к серверу по сети]]
  - [[Есть DateTime, нету Date. Можно ее автоматически заполнять при вставке?|Russian#У нас в таблице есть столбец timestamp datetime Для движка mergetree нужен столбец с date Как заполнить столбец с датой наименьшими усилиями]]
  - [PostgreSQL и ODBC](https://github.com/hatarist/clickhouse-faq/wiki/PostgreSQL_ODBC_ru)
- - [Сторонние библиотеки/клиенты/инструменты](https://github.com/hatarist/clickhouse-faq/wiki/ThirdParty_ru)
 
 ### Где можно посмотреть список изменений в новых версиях?
 
