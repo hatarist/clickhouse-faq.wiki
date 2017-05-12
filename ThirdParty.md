@@ -38,5 +38,6 @@ This page contains all kinds of stuff - libraries, clients, tools, repositories.
 
 # Repositories
 
-- [CentOS](https://github.com/redsoftbiz/clickhouse-rpm/)
-- [Mac OS X](https://github.com/hatarist/homebrew-clickhouse/)
+- [redsoftbiz/clickhouse-rpm](https://github.com/redsoftbiz/clickhouse-rpm/)
+- [altinity/clickhouse](https://packagecloud.io/altinity/clickhouse)
+- [hatarist/homebrew-clickhouse](https://github.com/hatarist/homebrew-clickhouse/)
