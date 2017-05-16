@@ -14,7 +14,7 @@ This page contains all kinds of stuff - libraries, clients, tools, repositories.
 
 ## C#
 
- - [killwort/ClickHouse-Net](https://github.com/killwort/ClickHouse-Net)
+ - [killwort/ClickHouse-Net](https://github.com/killwort/ClickHouse-Net) - works via the native protocol
 
 ## Golang
 
