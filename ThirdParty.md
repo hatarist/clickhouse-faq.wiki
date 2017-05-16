@@ -28,6 +28,7 @@ This page contains all kinds of stuff - libraries, clients, tools, repositories.
 
 ## Python
 
+ - [mymarilyn/clickhouse-driver](https://github.com/mymarilyn/clickhouse-driver) - works over the native protocol
  - [Infinidat/infi.clickhouse_orm](https://github.com/Infinidat/infi.clickhouse_orm) - ORM
  - [cloudflare/sqlalchemy-clickhouse](https://github.com/cloudflare/sqlalchemy-clickhouse) - SQLAlchemy driver
  - [xzkostyan/clickhouse-sqlalchemy](https://github.com/xzkostyan/clickhouse-sqlalchemy) - another SQLAlchemy driver
